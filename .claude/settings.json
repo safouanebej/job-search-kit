@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 cv/gen_cvs.py:*)",
+      "Bash(python3 .claude/skills/job-hunt/tracker.py:*)",
+      "Bash(pdflatex:*)",
+      "Bash(pdfinfo:*)",
+      "Bash(pdftotext:*)",
+      "WebSearch",
+      "WebFetch"
+    ]
+  }
+}
