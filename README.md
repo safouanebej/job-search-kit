@@ -21,7 +21,7 @@ Your profile will contain personal data, so **don't work in a public fork**.
 Click **"Use this template" → "Create a new repository" → Private** on GitHub, then clone your copy. Or:
 
 ```bash
-gh repo create my-job-search --private --template <owner>/job-search-kit --clone
+gh repo create my-job-search --private --template safouanebej/job-search-kit --clone
 cd my-job-search
 ```
 
